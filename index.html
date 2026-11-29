@@ -784,6 +784,10 @@
     line-height: 1.6;
   }
 
+  .step-item.step-solution {
+    grid-column: 1 / -1;
+  }
+
   .step-item.step-impact {
     grid-column: 1 / -1;
     background: var(--accent-soft);
@@ -1123,7 +1127,7 @@
       <!-- SLOT VIDEO WELCOMING (15–30 DETIK) -->
       <!-- SAMPLE VIDEO TALKING HEAD (LINK KE INSTAGRAM) -->
       <div class="video-card reveal" style="--d:2">
-        <a href="https://www.instagram.com/reel/GANTI_DENGAN_KODE_REEL_KAMU/" 
+        <a href="https://www.instagram.com/reel/Df4nb7vyTIu" 
           target="_blank" 
           rel="noopener" 
           class="video-wrapper video-link" 
@@ -1146,7 +1150,7 @@
           </div>
 
           <div class="subtitle-preview">
-            &ldquo;Tulis satu kalimat hook pembuka dari video IG kamu di sini biar pengunjung langsung kebayang gaya ngomongmu...&rdquo;
+            &ldquo;Kenapa isu penting politik sering tenggelam sama konflik horizontal / antar sesama ?&rdquo;
           </div>
         </a>
 
@@ -1208,104 +1212,116 @@
   <section id="bedah-kasus">
     <div class="container">
       <div class="section-header reveal">
-        <span class="mono eyebrow">02 / Bedah Kasus &amp; Analisis UX</span>
+        <span class="mono eyebrow">02 / Bedah Kasus Lapangan</span>
         <h2>Bagaimana masalah di lapangan diterjemahkan jadi solusi</h2>
-        <p>Tiga catatan pendek tentang merapikan alur kerja, menjembatani komunikasi lintas divisi, dan membedah pengalaman pengguna dari sisi psikologi.</p>
-      </div>
+        <p>Tiga catatan pendek tentang mengawal adopsi sistem di lini produksi, mengurai tiket lintas divisi, dan memastikan sistem memenuhi standar validasi farmasi.</p>
+        </div>
 
       <div class="cases-list">
 
         <!-- Case 1 -->
         <article class="case-card reveal" style="--d:0">
-          <span class="case-index" aria-hidden="true">01</span>
+        <span class="case-index" aria-hidden="true">01</span>
 
-          <div class="case-meta">
-            <span class="tag mono">Operational Flow</span>
-            <span class="tag mono">Compliance &amp; Adoption</span>
-          </div>
+        <div class="case-meta">
+            <span class="tag mono">2D Serialization &amp; BPOM</span>
+            <span class="tag mono">Human-Centered v2</span>
+            <span class="tag mono">Cross-Dept Bridge</span>
+        </div>
 
-          <h3>Merapikan alur serialisasi &amp; edukasi operator di lini produksi</h3>
+        <h3>Mengawal transisi 2D barcode dari tahap trial hingga adopsi penuh di lini produksi</h3>
 
-          <div class="case-steps">
+        <div class="case-steps">
             <div class="step-item">
-              <strong>Masalah Awal</strong>
-              <p>Proses pencatatan dan pelabelan kemasan pada lini produksi punya risiko tinggi salah input saat ritme kerja operator sedang cepat.</p>
+            <strong>Masalah Awal</strong>
+            <p>Regulasi ketat BPOM mewajibkan lini produksi beralih dari <em>batch coding</em> manual ke sistem serialisasi dan agregasi 2D barcode. Saat saya masuk, sistem baru berjalan di tahap <em>trial</em> terbatas pada lini Solid dan Non-Solid menggunakan aplikasi versi awal, sementara operator harus beradaptasi dengan ritme kerja mesin dan sistem yang serba terintegrasi.</p>
             </div>
+
             <div class="step-item">
-              <strong>Celah Alur &amp; Psikologi</strong>
-              <p>Operator bukan kurang teliti, tapi terbebani urutan langkah di layar yang kurang intuitif di bawah tekanan target produksi dan regulasi ketat.</p>
+            <strong>Celah Alur &amp; Psikologi</strong>
+            <p>Tantangannya bukan sekadar perangkat lunak baru, melainkan perubahan kebiasaan kerja di bawah tekanan target produksi. Antarmuka versi awal belum sepenuhnya mengikuti ergonomi gerak operator, sementara kendala teknis mesin di lapangan sering berdampak langsung pada integritas data—membutuhkan komunikasi cepat lintas level mulai dari operator, supervisor, QA, hingga manajer produksi.</p>
             </div>
-            <div class="step-item">
-              <strong>Solusi</strong>
-              <p>Menyesuaikan tata letak tombol agar sesuai urutan gerak operator, merapikan SOP lapangan, dan mendampingi pelatihan langsung dengan bahasa sederhana.</p>
+
+            <div class="step-item step-solution">
+            <strong>Solusi &amp; Peran di Lapangan</strong>
+            <p>Mengambil alih pengembangan aplikasi lini Solid dan Non-Solid menuju versi 2 dengan berangkat dari sudut pandang operator—menata ulang tata letak layar, urutan klik, dan UI/UX agar selaras dengan cara kerja mereka di lapangan. Di sisi operasional, saya melatihkan SOP serta penggunaan mesin-sistem secara langsung, sekaligus berkolaborasi dengan tim Engineering untuk memetakan dampak kerusakan mesin terhadap alur data dan merumuskan penyesuaian teknis yang dibutuhkan.</p>
             </div>
+
             <div class="step-item step-impact">
-              <strong>Dampak</strong>
-              <p>Alur kerja lini kemasan berjalan lebih lancar, kesalahan input berkurang, dan sistem tetap memenuhi standar validasi serta jejak audit.</p>
+            <strong>Dampak</strong>
+            <p>Penerapan serialisasi dan agregasi 2D barcode berkembang dari uji coba terbatas menjadi operasional harian yang stabil di lini Solid maupun Non-Solid—menjaga kepatuhan integritas data ke BPOM sekaligus membuat alur kerja operator jauh lebih intuitif.</p>
             </div>
-          </div>
+        </div>
         </article>
 
         <!-- Case 2 -->
         <article class="case-card reveal" style="--d:1">
-          <span class="case-index" aria-hidden="true">02</span>
+        <span class="case-index" aria-hidden="true">02</span>
 
-          <div class="case-meta">
-            <span class="tag mono">Cross-Team Bridge</span>
+        <div class="case-meta">
+            <span class="tag mono">MantisBT &amp; Triage</span>
+            <span class="tag mono">Business–IT Alignment</span>
             <span class="tag mono">Root-Cause Analysis</span>
-          </div>
+        </div>
 
-          <h3>Menelusuri tiket minor yang ternyata menyangkut alur lintas divisi</h3>
+        <h3>Mengurai bentrokan antara logika sistem dan proses bisnis nyata dari tiket harian user</h3>
 
-          <div class="case-steps">
+        <div class="case-steps">
             <div class="step-item">
-              <strong>Masalah Awal</strong>
-              <p>Muncul keluhan harian user yang awalnya terlihat seperti gangguan kecil pada tampilan data di salah satu sistem internal.</p>
+            <strong>Masalah Awal</strong>
+            <p>Melalui sistem pelacakan tiket internal (MantisBT), berbagai laporan pada sistem yang sudah berjalan—mulai dari anomali data, gangguan fungsi, hingga permintaan fitur baru—sering kali masuk hanya sebagai gejala singkat di permukaan.</p>
             </div>
+
             <div class="step-item">
-              <strong>Celah Alur &amp; Psikologi</strong>
-              <p>Setelah ditelusuri, akarnya bukan sekadar bug teknis, melainkan perbedaan cara pandang alur input antara tim hulu dan tim pembaca data di hilir.</p>
+            <strong>Celah Alur &amp; Psikologi</strong>
+            <p>Saat keluhan tersebut dicocokkan langsung dengan kondisi aktual di lapangan dan logika teknis di balik sistem, sering ditemukan ketidaksesuaian antara cara sistem bekerja dan alur proses bisnis yang dijalankan <em>user</em> sehari-hari.</p>
             </div>
-            <div class="step-item">
-              <strong>Solusi</strong>
-              <p>Memetakan ulang alur datanya, menyamakan definisi kebutuhan kedua belah pihak, lalu merumuskan spesifikasi perbaikan yang presisi untuk developer.</p>
+
+            <div class="step-item step-solution">
+            <strong>Solusi &amp; Peran di Lapangan</strong>
+            <p>Menghubungi <em>user</em> terkait untuk menggali konteks kebutuhan yang sebenarnya, lalu memeriksa alur teknis sistem untuk melihat batasan dan celahnya. Dari situ, saya memfasilitasi diskusi untuk mencari <em>win-win solution</em>—menjelaskan opsi paling masuk akal kepada <em>user</em>, lalu mengeksekusi perbaikan teknisnya secara langsung atau merumuskannya menjadi spesifikasi yang presisi bagi tim <em>developer</em>.</p>
             </div>
+
             <div class="step-item step-impact">
-              <strong>Dampak</strong>
-              <p>Masalah selesai tanpa perlu bongkar ulang sistem besar-besaran, dan komunikasi antar-divisi terkait data tersebut menjadi satu bahasa.</p>
+            <strong>Dampak</strong>
+            <p>Perbaikan kendala maupun penambahan fitur berjalan tepat sasaran tanpa miskomunikasi berulang antara <em>user</em> dan tim teknis, sehingga sistem tetap relevan mengikuti kebutuhan operasional lapangan.</p>
             </div>
-          </div>
+        </div>
         </article>
 
         <!-- Case 3 -->
         <article class="case-card reveal" style="--d:2">
-          <span class="case-index" aria-hidden="true">03</span>
+        <span class="case-index" aria-hidden="true">03</span>
 
-          <div class="case-meta">
-            <span class="tag mono">UX &amp; Psychology</span>
-            <span class="tag mono">Analisis Mandiri</span>
-          </div>
+        <div class="case-meta">
+            <span class="tag mono">CSV &amp; Pharma Compliance</span>
+            <span class="tag mono">QA–IT Bridge</span>
+            <span class="tag mono">Risk Assessment</span>
+        </div>
 
-          <h3>Kenapa satu tombol yang salah posisi bisa membuat pengguna ragu?</h3>
+        <h3>Membangun dokumentasi validasi sistem komputerisasi (CSV) untuk menjamin kelayakan operasional</h3>
 
-          <div class="case-steps">
+        <div class="case-steps">
             <div class="step-item">
-              <strong>Masalah Awal</strong>
-              <p>Banyak antarmuka website dan aplikasi yang secara fungsi berjalan normal, namun sering memicu salah klik atau membuat pengguna berhenti lama.</p>
+            <strong>Masalah Awal</strong>
+            <p>Sejumlah sistem komputerisasi yang sudah berjalan di perusahaan belum dilengkapi dokumentasi validasi formal sesuai standar regulasi industri farmasi, padahal setiap alur data wajib dapat dibuktikan kesesuaiannya antara <em>input</em> dan hasil yang diharapkan (<em>expected output</em>).</p>
             </div>
+
             <div class="step-item">
-              <strong>Celah Alur &amp; Psikologi</strong>
-              <p>Terlalu banyak aksi sejajar memicu <em>decision fatigue</em>, sementara hierarki visual yang kabur membuat mata gagal menangkap pilihan utama dalam 3 detik.</p>
+            <strong>Celah Alur &amp; Kepatuhan</strong>
+            <p>Tim QA berfokus pada pemenuhan kriteria regulasi dan keamanan mutu, sementara tim teknis berfokus pada berjalannya fungsi aplikasi. Tanpa jembatan yang memahami kedua bahasa tersebut, pengujian alur data dan pemetaan risiko sistem sulit diterjemahkan ke dalam bukti audit yang utuh.</p>
             </div>
-            <div class="step-item">
-              <strong>Solusi</strong>
-              <p>Membedah ulang tata letak menggunakan prinsip beban kognitif (<em>cognitive load</em>), kontras visual, dan mikro-teks yang memberi kepastian hasil aksi.</p>
+
+            <div class="step-item step-solution">
+            <strong>Solusi &amp; Peran di Lapangan</strong>
+            <p>Menjadi penghubung antara standar regulasi QA dan sisi teknis IT untuk memvalidasi sistem yang ada—mulai dari menyusun <em>Validation Plan</em> dan <em>Functional Risk Assessment</em> (FRA) untuk menentukan tingkat kekritisan sistem, merancang protokol kualifikasi (<em>DQ, IQ, OQ, PQ</em>) guna menguji alur data aktual, hingga merangkum kelayakan sistem serta jadwal re-validasi dalam <em>Validation Summary Report</em> (VSR).</p>
             </div>
+
             <div class="step-item step-impact">
-              <strong>Dampak</strong>
-              <p>Menjadi kerangka evaluasi praktis untuk menilai apakah sebuah tampilan benar-benar membantu manusia atau justru menambah beban mikir.</p>
+            <strong>Dampak</strong>
+            <p>Sistem komputerisasi yang digunakan dalam operasional kini memiliki dasar kelayakan yang terukur tingkat risikonya, terdokumentasi secara runtut dari perencanaan hingga laporan akhir, dan siap dipertanggungjawabkan secara regulasi.</p>
             </div>
-          </div>
+        </div>
         </article>
 
       </div>
@@ -1323,41 +1339,41 @@
 
       <div class="story-grid">
 
-        <!-- Kolom Video -->
+       <!-- Kolom Video -->
         <div class="reveal" style="--d:0">
-          <div class="col-title">
+        <div class="col-title">
             <h3>Video Talking Head</h3>
-            <span class="mono">Visual &amp; Psikologi</span>
-          </div>
+            <span class="mono">Sistem &amp; Psikologi</span>
+        </div>
 
-          <div class="media-stack">
-            <a href="#" class="video-item">
-              <div class="video-item-top mono">
-                <span>▶ Tonton Konsep</span>
-                <span class="dur">01:15</span>
-              </div>
-              <h4>Kenapa isu penting negara sering tenggelam oleh drama konflik horizontal?</h4>
-              <p>Membedah bagaimana algoritma media sosial memanfaatkan celah psikologi emosi manusia untuk mengalihkan perhatian publik.</p>
+        <div class="media-stack">
+            <a href="https://www.instagram.com/reel/Df4nb7vyTIu" target="_blank" rel="noopener" class="video-item">
+            <div class="video-item-top mono">
+                <span>▶ Video Utama</span>
+                <span class="dur">IG REELS ↗</span>
+            </div>
+            <h4>Kenapa isu penting sering kali tenggelam oleh drama konflik horizontal?</h4>
+            <p>Membedah bagaimana cara kerja sistem dan algoritma bertemu dengan celah psikologi emosi manusia—membuat perhatian publik mudah teralihkan dari persoalan utama.</p>
             </a>
 
-            <a href="#" class="video-item">
-              <div class="video-item-top mono">
-                <span>▶ Tonton Konsep</span>
-                <span class="dur">01:00</span>
-              </div>
-              <h4>Aplikasi gratis yang sebenarnya membayar dengan perilaku kita</h4>
-              <p>Menjelaskan prinsip <em>Zero-Price Effect</em> dan bagaimana kebiasaan pengguna sehari-hari menjadi komoditas data.</p>
+            <a href="https://www.instagram.com/reel/DcTMwcrJg0m" target="_blank" rel="noopener" class="video-item">
+            <div class="video-item-top mono">
+                <span>▶ Perspektif Sosial</span>
+                <span class="dur">IG REELS ↗</span>
+            </div>
+            <h4>Membedah doktrin &ldquo;banyak anak banyak rezeki&rdquo; dan pilihan childfree</h4>
+            <p>Mengajak melihat ulang ekspektasi anak sebagai &ldquo;investasi&rdquo;—dan memaknai keputusan <em>childfree</em> bukan sebagai egoisme, melainkan bentuk cinta diri yang realistis saat belum siap bertanggung jawab penuh atas kebahagiaan anak.</p>
             </a>
 
-            <a href="#" class="video-item">
-              <div class="video-item-top mono">
-                <span>▶ Tonton Konsep</span>
-                <span class="dur">00:55</span>
-              </div>
-              <h4>Kenapa tampilan yang "simpel" justru paling susah dibuat?</h4>
-              <p>Catatan singkat soal beban kognitif pada desain antarmuka dan kenapa mengurangi elemen jauh lebih sulit daripada menambah fitur.</p>
+            <a href="https://www.instagram.com/reel/DaKyB-2J59e" target="_blank" rel="noopener" class="video-item">
+            <div class="video-item-top mono">
+                <span>▶ Psikologi Relasi</span>
+                <span class="dur">IG REELS ↗</span>
+            </div>
+            <h4>Attachment Theory: Memahami dinamika Anxious &amp; Avoidant dalam hubungan</h4>
+            <p>Membahas pola keterikatan dua karakter yang kerap berbenturan—bukan untuk mencari siapa yang salah atau benar, melainkan memahami kebutuhan emosional serta batasan (<em>boundaries</em>) masing-masing.</p>
             </a>
-          </div>
+        </div>
         </div>
 
         <!-- Kolom Esai -->
@@ -1368,24 +1384,24 @@
           </div>
 
           <div class="essay-list">
-            <a href="#" class="essay-item">
-              <h4><span>Menjadi penerjemah di antara mesin dan manusia</span><span class="arrow">↗</span></h4>
-              <p>Refleksi tentang kenapa kemampuan mendengar jauh lebih krusial daripada sekadar hafal istilah teknis.</p>
+            <a href="https://medium.com/@yogadinugroho/gitasav-was-right-childfree-adalah-anti-aging-terbaik-di-tengah-gempuran-ppn-12-dan-negara-yang-f15bb6575351?sharedUserId=yogadinugroho" target="_blank" class="essay-item">
+            <h4><span>Gitasav Was Right: Childfree sebagai "Anti-Aging" di Tengah PPN 12%</span><span class="arrow">↗</span></h4>
+            <p>Omongan yang dulu dihujat sebagai sombong ternyata menyimpan logika soal biaya hidup, kesiapan, dan arti tanggung jawab sebelum membawa nyawa baru.</p>
             </a>
 
-            <a href="#" class="essay-item">
-              <h4><span>Belajar dari layar yang membuat kita lelah</span><span class="arrow">↗</span></h4>
-              <p>Catatan kecil tentang empati digital, tata letak visual, dan cara teknologi memperlakukan perhatian kita.</p>
+            <a href="https://medium.com/@yogadinugroho/pasal-b90b298fda65?sharedUserId=yogadinugroho" target="_blank" class="essay-item">
+            <h4><span>Pasal: Anatomi Menara yang Merasakan Kelelahan</span><span class="arrow">↗</span></h4>
+            <p>Esai puitis tentang tuntutan menjadi tangguh yang diam-diam menjadi penjara bagi laki-laki, dan keberanian untuk meruntuhkannya demi menjadi manusia utuh.</p>
             </a>
 
-            <a href="#" class="essay-item">
-              <h4><span>Merapikan yang sudah ada vs membangun dari nol</span><span class="arrow">↗</span></h4>
-              <p>Perspektif lain tentang nilai kerja di balik layar dalam menjaga sistem tetap hidup di dunia nyata.</p>
+            <a href="https://medium.com/@yogadinugroho/di-antara-sunyi-dan-distorsi-3696612dc10e?sharedUserId=yogadinugroho" class="essay-item" target="_blank">
+            <h4><span>Di Antara Sunyi dan Distorsi</span><span class="arrow">↗</span></h4>
+            <p>Catatan tentang alibi penolakan, konser perdana, dan band yang mendadak mencuri perhatian. Dari "mending duduk" sampai jilat ludah sendiri.</p>
             </a>
 
-            <a href="#" class="essay-item">
-              <h4><span>Pertama kali mendengar: soal rasa, cerita, dan ekspektasi</span><span class="arrow">↗</span></h4>
-              <p>Esai personal tentang bagaimana sebuah karya membangun koneksi emosional sejak detik pertama.</p>
+            <a href="https://medium.com/@yogadinugroho/why-being-childfree-simply-makes-more-sense-834d8f3981ef?sharedUserId=yogadinugroho" class="essay-item">
+            <h4><span>Why Being Childfree Simply Makes More Sense</span><span class="arrow">↗</span></h4>
+            <p>Merenungkan ulang arti warisan, rumah yang sudah selesai, dan kejujuran dalam memilih jalan di luar ekspektasi sosial yang bising.</p>
             </a>
           </div>
         </div>
@@ -1405,11 +1421,11 @@
       <h2>Lagi butuh partner diskusi soal alur sistem, pengalaman pengguna, atau mau ngajak kolaborasi konten? Ngobrol aja dulu.</h2>
 
       <div class="social-links">
-        <a href="#" target="_blank" rel="noopener">
+        <a href="https://www.linkedin.com/in/yogadinugroho" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM10 9h3.8v1.7h.05c.53-.95 1.83-1.95 3.76-1.95C21.5 8.75 22 11 22 14.1V21h-4v-6.1c0-1.46-.03-3.34-2.05-3.34-2.05 0-2.36 1.58-2.36 3.23V21h-3.6z"/></svg>
           LinkedIn
         </a>
-        <a href="#" target="_blank" rel="noopener">
+        <a href="https://medium.com/@yogadinugroho" target="_blank" rel="noopener">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 4h16v16H4z" opacity=".18"/><path d="M6.5 8.5h1.8v7H6.5zM7.4 5.4a1.05 1.05 0 1 1 0 2.1 1.05 1.05 0 0 1 0-2.1zM10 8.5h1.7v1c.3-.55 1.05-1.15 2.15-1.15 2.3 0 2.75 1.4 2.75 3.3v3.85h-1.8v-3.4c0-.85-.02-1.9-1.15-1.9-1.15 0-1.35.9-1.35 1.85v3.45H10z"/></svg>
           Medium
         </a>
@@ -1417,7 +1433,7 @@
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 5.8a4.8 4.8 0 0 1-1.1-3.1h-3v12.1a2.7 2.7 0 1 1-2.3-2.7V9a5.7 5.7 0 1 0 5.3 5.7V9.3a7.8 7.8 0 0 0 4.1 1.2V7.6a4.8 4.8 0 0 1-3-1.8z"/></svg>
           TikTok
         </a>
-        <a href="mailto:halo@domainkamu.com">
+        <a href="mailto:yogaadi.work@gmail.com">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3.5 6.5 8.5 6 8.5-6"></path></svg>
           Email
         </a>
