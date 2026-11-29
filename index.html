@@ -1,605 +1,1622 @@
 <!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <!--==================== Favicon ========================-->
-    <link rel="icon" href="assets/img/react.svg" type="image/png" />
+<html lang="id">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<meta name="description" content="Yoga — Systems Thinker & Technical Storyteller. Menjembatani kebutuhan user, aturan operasional, dan tim teknis." />
+<meta name="theme-color" content="#FAFAF9" />
+<title>Yoga — Systems Thinker & Technical Storyteller</title>
 
-    <title>Yoga Adi Nugroho - Developer</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
 
-    <!--=================== Google Fonts ====================-->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"
-      rel="stylesheet"
-    />
+<script>
+  (function () {
+    document.documentElement.classList.add('js');
+    try {
+      var saved = localStorage.getItem('theme');
+      var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+      document.documentElement.dataset.theme = saved || (prefersDark ? 'dark' : 'light');
+    } catch (e) {}
+  })();
+</script>
 
-    <!--=================== Remixicons ====================-->
-    <link
-      href="https://cdn.jsdelivr.net/npm/remixicon@2.5.0/fonts/remixicon.css"
-      rel="stylesheet"
-    />
+<style>
+  /* ============ TOKENS ============ */
+  :root {
+    --bg: #FAFAF9;
+    --bg-soft: #F5F5F4;
+    --surface: #FFFFFF;
+    --surface-2: #FCFCFB;
 
-    <!--=================== SwiperJS CSS ====================-->
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.css"
-    />
+    --text: #18181B;
+    --text-muted: #52525B;
+    --text-light: #71717A;
 
-    <!--=================== Main CSS ====================-->
-    <link rel="stylesheet" href="assets/css/main.css" />
-  </head>
+    --border: #E7E5E4;
+    --border-strong: #D6D3D1;
 
-  <body>
-    <!--===================== Header =====================-->
-    <header id="header" class="header">
-      <nav class="nav container">
-        <a href="index.html" class="nav__brand">Yoga Adi Nugroho</a>
-        <div class="nav__menu" id="nav-menu">
-          <ul class="nav__list">
-            <li class="nav__item">
-              <a href="#home" class="nav__link">
-                <i class="ri-home-line nav__icon"></i>
-                Home
-              </a>
-            </li>
-            <li class="nav__item">
-              <a href="#about" class="nav__link">
-                <i class="ri-user-line nav__icon"></i>
-                About
-              </a>
-            </li>
-            <li class="nav__item">
-              <a href="#skills" class="nav__link">
-                <i class="ri-medal-line nav__icon"></i>
-                Skills</a
-              >
-            </li>
-            <li class="nav__item">
-              <a href="#portfolio" class="nav__link">
-                <i class="ri-message-line nav__icon"></i>
-                Portfolio</a
-              >
-            </li>
-            <li class="nav__item">
-              <a href="#contact" class="nav__link">
-                <i class="ri-phone-line nav__icon"></i>
-                Contact</a
-              >
-            </li>
-          </ul>
-        </div>
-        <div class="nav__buttons">
-          <span class="theme__toggle">
-            <i id="theme-toggle" class="ri-moon-line"></i>
-          </span>
-          <span class="nav__toggle">
-            <i id="nav-toggle" class="ri-menu-4-line"></i>
-          </span>
-        </div>
-      </nav>
-    </header>
+    --accent: #0F766E;
+    --accent-soft: #F0FDFA;
+    --accent-border: rgba(15, 118, 110, 0.22);
 
-    <!--===================== Main =====================-->
-    <main class="main">
-      <!--===================== Home =====================-->
-      <section id="home" class="home">
-        <div class="d-grid home__wrapper container">
-          <div class="home__content">
-            <h1 class="home__title">
-              I'm <span class="home__name">Yoga,</span><br />
-              Junior IT Staff<br />
-            </h1>
-            <a href="#contact" class="btn btn--primary">
-              <i class="ri-mail-line"></i>
-              Hire Me
-            </a>
-            <div class="social">
-              <span class="social__title">Follow Me</span>
-              <ul class="social__list">
-                <li class="social__item">
-                  <a
-                    href="https://www.instagram.com/i3.4319/"
-                    target="_blank"
-                    class="social__link"
-                  >
-                    <i class="ri-instagram-fill"></i>
-                  </a>
-                </li>
-                <li class="social__item">
-                  <a
-                    href="https://www.x.com/yadngr/"
-                    target="_blank"
-                    class="social__link"
-                  >
-                    <i class="ri-twitter-fill"></i>
-                  </a>
-                </li>
-                <li class="social__item">
-                  <a
-                    href="https://www.linkedin.com/in/yoga-adi-nugroho-33346920a/"
-                    target="_blank"
-                    class="social__link"
-                  >
-                    <i class="ri-linkedin-fill"></i>
-                  </a>
-                </li>
-              </ul>
-            </div>
-          </div>
-          <img
-            src="assets/img/home.png"
-            alt="Yoga Adi Nugroho"
-            class="home__img"
-          />
-        </div>
-      </section>
+    --shadow-sm: 0 1px 2px rgba(24, 24, 27, 0.05);
+    --shadow-md: 0 10px 30px -12px rgba(24, 24, 27, 0.16), 0 2px 8px rgba(24, 24, 27, 0.04);
 
-      <!--===================== About =====================-->
-      <section id="about" class="about section">
-        <div class="d-grid about__wrapper container">
-          <div class="about__content">
-            <span class="section__subtitle">About Me</span>
-            <h2 class="section__title">
-              I Design and Develop user experiences that simplify people's
-              online interactions
-            </h2>
-            <p class="about__description">
-              Junior IT Staff who is passionate about technology and
-              desktop development. Enthusiastic, highly motivated, a natural
-              leader, capable of working in a team, and possesses strong
-              problem-solving skills.
-            </p>
-            <a
-              href="https://drive.google.com/file/d/1BuD62LgmKSQh3BMhtV9maR2zmV_AG348/view?usp=sharing"
-              target="_blank"
-              class="btn btn--primary"
-              ><i class="ri-article-line"></i>Download CV</a
-            >
-          </div>
-          <img
-            src="assets/img/about.jpg"
-            alt="Yoga Adi Nugroho"
-            class="about__img"
-          />
-        </div>
-      </section>
+    --radius: 16px;
+    --radius-sm: 10px;
+    --max-width: 1040px;
 
-      <!--===================== Skills =====================-->
-      <section id="skills" class="skills section section-bg">
-        <div class="section__header container">
-          <span class="section__subtitle">Skills</span>
-          <h2 class="section__title">Some of My Working Tools</h2>
-        </div>
+    --ease: cubic-bezier(0.22, 1, 0.36, 1);
+    color-scheme: light;
+  }
 
-        <div class="skills__content">
-          <div class="skills__content-wrapper">
-            <div class="skills__card">
-              <div class="skills__img-wrapper">
-                <img
-                  src="assets/img/html-logo.svg"
-                  alt="HTML Logo"
-                  class="skills__img"
-                />
-              </div>
-              <h3 class="skills__name">HTML5</h3>
-            </div>
-            <div class="skills__card">
-              <div class="skills__img-wrapper">
-                <img
-                  src="assets/img/css-logo.svg"
-                  alt="CSS Logo"
-                  class="skills__img"
-                />
-              </div>
-              <h3 class="skills__name">CSS 3</h3>
-            </div>
-            <div class="skills__card">
-              <div class="skills__img-wrapper">
-                <img
-                  src="assets/img/javascript-logo.svg"
-                  alt="JavaScript Logo"
-                  class="skills__img"
-                />
-              </div>
-              <h3 class="skills__name">JavaScript</h3>
-            </div>
-            <div class="skills__card">
-              <div class="skills__img-wrapper">
-                <img
-                  src="assets/img/php-logo.svg"
-                  alt="PHP Logo"
-                  class="skills__img"
-                />
-              </div>
-              <h3 class="skills__name">PHP</h3>
-            </div>
-            <div class="skills__card">
-              <div class="skills__img-wrapper">
-                <img
-                  src="assets/img/nodejs-logo.svg"
-                  alt="Node.Js Logo"
-                  class="skills__img"
-                />
-              </div>
-              <h3 class="skills__name">Node.Js</h3>
-            </div>
-            <div class="skills__card">
-              <div class="skills__img-wrapper">
-                <img
-                  src="assets/img/react-logo.svg"
-                  alt=" React  Logo"
-                  class="skills__img"
-                />
-              </div>
-              <h3 class="skills__name">React</h3>
-            </div>
-            <div class="skills__card">
-              <div class="skills__img-wrapper">
-                <img
-                  src="assets/img/bootstrap-logo.svg"
-                  alt="Bootstrap Logo"
-                  class="skills__img"
-                />
-              </div>
-              <h3 class="skills__name">Bootstrap</h3>
-            </div>
-            <div class="skills__card">
-              <div class="skills__img-wrapper">
-                <img
-                  src="assets/img/tailwind-logo.svg"
-                  alt="Tailwind Logo"
-                  class="skills__img"
-                />
-              </div>
-              <h3 class="skills__name">Tailwind CSS</h3>
-            </div>
-            <div class="skills__card">
-              <div class="skills__img-wrapper">
-                <img
-                  src="assets/img/npm-logo.svg"
-                  alt="NPM Logo"
-                  class="skills__img"
-                />
-              </div>
-              <h3 class="skills__name">NPM</h3>
-            </div>
-            <div class="skills__card">
-              <div class="skills__img-wrapper">
-                <img
-                  src="assets/img/mysql-logo.svg"
-                  alt="MySQL Logo"
-                  class="skills__img"
-                />
-              </div>
-              <h3 class="skills__name">MySQL</h3>
-            </div>
-            <div class="skills__card">
-              <div class="skills__img-wrapper">
-                <img
-                  src="assets/img/vb-logo.svg"
-                  alt="Visual Basic Logo"
-                  class="skills__img"
-                />
-              </div>
-              <h3 class="skills__name">Visual Basic</h3>
-            </div>
-            <div class="skills__card">
-              <div class="skills__img-wrapper">
-                <img
-                  src="assets/img/dotnet-logo.svg"
-                  alt="Visual Basic Logo"
-                  class="skills__img"
-                />
-              </div>
-              <h3 class="skills__name">.NET</h3>
-            </div>
-          </div>
-        </div>
-      </section>
+  [data-theme="dark"] {
+    --bg: #0C0A09;
+    --bg-soft: #141110;
+    --surface: #161312;
+    --surface-2: #1B1817;
 
-      <!--===================== Portfolio =====================-->
-      <section id="portfolio" class="portfolio section">
-        <div class="section__header container">
-          <span class="section__subtitle">Portfolio</span>
-          <h2 class="section__title">Featured Projects</h2>
-        </div>
+    --text: #FAFAF9;
+    --text-muted: #A8A29E;
+    --text-light: #78716C;
 
-        <div class="d-grid portfolio__wrapper container">
-          <div class="portfolio__project">
-            <div class="portfolio__overlay"></div>
-            <img
-              src="assets/img/project1.png"
-              alt="Yoyo Restaurants"
-              class="portfolio__img"
-            />
-            <div class="portfolio__info">
-              <div class="portfolio__info-wrapper">
-                <h3 class="portfolio__title">Yoyo Restaurants</h3>
-                <p class="portfolio__description">
-                  Discover restaurants, read reviews, and add favorite
-                  restaurants
-                </p>
-              </div>
-            </div>
-            <a
-              href="https://yoyorestaurants.netlify.app/"
-              target="_blank"
-              class="portfolio__link"
-            >
-              <i class="ri-external-link-line"></i>
-            </a>
-          </div>
+    --border: #292524;
+    --border-strong: #3F3A37;
 
-          <div class="portfolio__project">
-            <div class="portfolio__overlay"></div>
-            <img
-              src="assets/img/project2.png"
-              alt="aoDe "
-              class="portfolio__img"
-            />
-            <div class="portfolio__info">
-              <div class="portfolio__info-wrapper">
-                <h3 class="portfolio__title">aoDe</h3>
-                <p class="portfolio__description">
-                  Learn, memorize, and listen to daily prayers with joy and
-                  pleasure
-                </p>
-              </div>
-            </div>
-            <a
-              href="https://aode.netlify.app/"
-              target="_blank"
-              class="portfolio__link"
-            >
-              <i class="ri-external-link-line"></i>
-            </a>
-          </div>
+    --accent: #2DD4BF;
+    --accent-soft: rgba(45, 212, 191, 0.08);
+    --accent-border: rgba(45, 212, 191, 0.24);
 
-          <div class="portfolio__project">
-            <div class="portfolio__overlay"></div>
-            <img
-              src="assets/img/project3.png"
-              alt="NoteSync"
-              class="portfolio__img"
-            />
-            <div class="portfolio__info">
-              <div class="portfolio__info-wrapper">
-                <h3 class="portfolio__title">NoteSync</h3>
-                <p class="portfolio__description">
-                  Create and save your notes easily and quickly
-                </p>
-              </div>
-            </div>
-            <a
-              href="https://notesyncapp.netlify.app/"
-              target="_blank"
-              class="portfolio__link"
-            >
-              <i class="ri-external-link-line"></i>
-            </a>
-          </div>
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.5);
+    --shadow-md: 0 12px 34px -14px rgba(0, 0, 0, 0.75);
 
-          <div class="portfolio__project">
-            <div class="portfolio__overlay"></div>
-            <img
-              src="assets/img/project4.png"
-              alt="Desa Wisata Mojoroto"
-              class="portfolio__img"
-            />
-            <div class="portfolio__info">
-              <div class="portfolio__info-wrapper">
-                <h3 class="portfolio__title">Mojoroto Tuourism Village</h3>
-                <p class="portfolio__description">
-                  Visit the tourist village and discover various cultural
-                  diversity and traditions
-                </p>
-              </div>
-            </div>
-            <a
-              href="https://desawisatamojoroto.netlify.app/"
-              target="_blank"
-              class="portfolio__link"
-            >
-              <i class="ri-external-link-line"></i>
-            </a>
-          </div>
+    color-scheme: dark;
+  }
 
-          <div class="portfolio__project">
-            <div class="portfolio__overlay"></div>
-            <img
-              src="assets/img/project5.png"
-              alt="Teacher Decision Support System"
-              class="portfolio__img"
-            />
-            <div class="portfolio__info">
-              <div class="portfolio__info-wrapper">
-                <h3 class="portfolio__title">
-                  Teacher Decision Support System
-                </h3>
-                <p class="portfolio__description">
-                  Decision support system for teacher performance assessment
-                  based on criteria
-                </p>
-              </div>
-            </div>
-            <a href="javascript:void(0)" class="portfolio__link">
-              <i class="ri-external-link-line"></i>
-            </a>
-          </div>
+  /* ============ RESET ============ */
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 
-          <div class="portfolio__project">
-            <div class="portfolio__overlay"></div>
-            <img
-              src="assets/img/project6.png"
-              alt="Raya Permata Mandiri"
-              class="portfolio__img"
-            />
-            <div class="portfolio__info">
-              <div class="portfolio__info-wrapper">
-                <h3 class="portfolio__title">Raya Permata Mandiri</h3>
-                <p class="portfolio__description">
-                  Discover and get to know the institution through our landing
-                  page website
-                </p>
-              </div>
-            </div>
-            <a
-              href="https://rayapermatamandiri.netlify.app/"
-              target="_blank"
-              class="portfolio__link"
-            >
-              <i class="ri-external-link-line"></i>
-            </a>
-          </div>
-        </div>
-      </section>
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
 
-      <!--===================== Contact =====================-->
-      <section id="contact" class="contact section section-bg">
-        <div class="section__header container">
-          <span class="section__subtitle">Let's Talk</span>
-          <h2 class="section__title">
-            Have a Project Idea ? Feel Free to Contact
-          </h2>
-        </div>
-        <div class="d-grid contact__wrapper container">
-          <form action="" class="contact__form">
-            <div class="form__group">
-              <label for="" class="form__label">Name</label>
-              <input
-                type="text"
-                class="form__input"
-                placeholder="Enter your name"
-                required
-              />
-            </div>
-            <div class="form__group">
-              <label for="" class="form__label">Email</label>
-              <input
-                type="email"
-                class="form__input"
-                placeholder="Enter your email"
-                required
-              />
-            </div>
-            <div class="form__group">
-              <label for="" class="form__label">Message</label>
-              <textarea
-                class="form__input form__textarea"
-                placeholder="Tell me about your project"
-              ></textarea>
-            </div>
-            <button type="submit" class="btn btn--primary">
-              <i class="ri-send-plane-line"></i>Send Message
-            </button>
-          </form>
-          <div class="d-grid contact__content">
-            <div class="contact__info">
-              <div class="contact__icon">
-                <i class="ri-whatsapp-line"></i>
-              </div>
-              <div class="contact__info-wrapper">
-                <h3 class="contact__title">What'sApp:</h3>
-                <p class="contact__description">(+62) 857 2521 3643</p>
-              </div>
-            </div>
+  body {
+    background-color: var(--bg);
+    color: var(--text);
+    font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    font-size: 16px;
+    line-height: 1.65;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    overflow-x: hidden;
+    transition: background-color .35s var(--ease), color .35s var(--ease);
+  }
 
-            <div class="contact__info">
-              <div class="contact__icon">
-                <i class="ri-mail-line"></i>
-              </div>
-              <div class="contact__info-wrapper">
-                <h3 class="contact__title">Email:</h3>
-                <p class="contact__description">yogaadi.work@gmail.com</p>
-              </div>
-            </div>
+  /* Subtle film grain */
+  body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: 9999;
+    pointer-events: none;
+    opacity: 0.028;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E");
+  }
+  [data-theme="dark"] body::before { opacity: 0.045; }
 
-            <div class="contact__info">
-              <div class="contact__icon">
-                <i class="ri-map-pin-line"></i>
-              </div>
-              <div class="contact__info-wrapper">
-                <h3 class="contact__title">Location:</h3>
-                <p class="contact__description">Sragen, Jawa Tengah</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-    </main>
+  h1, h2, h3, h4, .brand {
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    letter-spacing: -0.022em;
+    line-height: 1.2;
+    color: var(--text);
+  }
 
-    <!--===================== Footer =====================-->
-    <footer class="footer">
-      <div class="d-grid footer__wrapper container">
-        <div class="footer__content">
-          <h4 class="footer__name">Yoga Adi Nugroho</h4>
-          <ul class="footer__list">
-            <li class="footer__item">
-              <a href="#home" class="footer__link">Home</a>
-            </li>
-            <li class="footer__item">
-              <a href="#about" class="footer__link">About</a>
-            </li>
-            <li class="footer__item">
-              <a href="#skills" class="footer__link">Skills</a>
-            </li>
-            <li class="footer__item">
-              <a href="#portfolio" class="footer__link">Portfolio</a>
-            </li>
-            <li class="footer__item">
-              <a href="#contact" class="footer__link">Contact</a>
-            </li>
-          </ul>
-          <ul class="social__list">
-            <li class="social__item">
-              <a
-                href="https://www.instagram.com/i3.4319/"
-                target="_blank"
-                class="social__link"
-              >
-                <i class="ri-instagram-fill"></i>
-              </a>
-            </li>
-            <li class="social__item">
-              <a
-                href="https://www.x.com/yadngr/"
-                target="_blank"
-                class="social__link"
-              >
-                <i class="ri-twitter-fill"></i>
-              </a>
-            </li>
-            <li class="social__item">
-              <a
-                href="https://www.linkedin.com/in/yoga-adi-nugroho-33346920a/"
-                target="_blank"
-                class="social__link"
-              >
-                <i class="ri-linkedin-fill"></i>
-              </a>
-            </li>
-          </ul>
-        </div>
-      </div>
-      <div class="footer__copyright container">
-        <p>&copy; Copyright 2023 Designed by Yoga Adi Nugroho.</p>
-      </div>
-    </footer>
-    <a href="#" id="scrolltop" class="scrolltop">
-      <i class="ri-arrow-up-line"></i>
+  a { color: inherit; }
+
+  .mono {
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.76rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+  }
+
+  .container {
+    width: 100%;
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 24px;
+  }
+
+  ::selection { background: var(--accent); color: var(--bg); }
+
+  :focus-visible {
+    outline: 2px solid var(--accent);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+
+  /* ============ HEADER ============ */
+  header {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    background: color-mix(in srgb, var(--bg) 82%, transparent);
+    -webkit-backdrop-filter: blur(14px) saturate(180%);
+    backdrop-filter: blur(14px) saturate(180%);
+    border-bottom: 1px solid var(--border);
+    transition: background-color .35s var(--ease), border-color .35s var(--ease);
+  }
+
+  .nav-inner {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    height: 68px;
+  }
+
+  .brand {
+    margin-right: auto;
+    font-weight: 800;
+    font-size: 1.12rem;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+  }
+
+  .brand-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: var(--accent);
+    display: inline-block;
+    box-shadow: 0 0 0 0 var(--accent-border);
+    animation: pulseDot 3s var(--ease) infinite;
+  }
+  @keyframes pulseDot {
+    0%, 70%, 100% { box-shadow: 0 0 0 0 var(--accent-border); }
+    35% { box-shadow: 0 0 0 6px transparent; }
+  }
+
+  .nav-links {
+    display: flex;
+    gap: 4px;
+  }
+
+  .nav-links a {
+    text-decoration: none;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+    font-weight: 500;
+    padding: 8px 12px;
+    border-radius: 8px;
+    transition: color .2s var(--ease), background-color .2s var(--ease);
+    position: relative;
+  }
+
+  .nav-links a:hover { color: var(--text); background: var(--bg-soft); }
+
+  .nav-links a.active { color: var(--accent); }
+  .nav-links a.active::after {
+    content: "";
+    position: absolute;
+    left: 12px; right: 12px; bottom: 2px;
+    height: 2px;
+    border-radius: 2px;
+    background: var(--accent);
+  }
+
+  .nav-actions { display: flex; align-items: center; gap: 6px; }
+
+  .icon-btn {
+    width: 38px; height: 38px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    background: transparent;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    color: var(--text-muted);
+    cursor: pointer;
+    transition: all .2s var(--ease);
+  }
+  .icon-btn:hover { color: var(--text); border-color: var(--border-strong); background: var(--bg-soft); }
+  .icon-btn svg { width: 17px; height: 17px; }
+
+  #themeToggle .ic-moon { display: none; }
+  [data-theme="dark"] #themeToggle .ic-moon { display: block; }
+  [data-theme="dark"] #themeToggle .ic-sun { display: none; }
+
+  .menu-btn { display: none; }
+
+  /* Scroll progress */
+  .scroll-progress {
+    position: absolute;
+    left: 0; right: 0; bottom: 0;
+    height: 2px;
+    background: transparent;
+    pointer-events: none;
+  }
+  .scroll-progress span {
+    display: block;
+    height: 100%;
+    width: 0%;
+    background: var(--accent);
+    transition: width .1s linear;
+  }
+
+  /* ============ HERO ============ */
+  .hero {
+    position: relative;
+    padding: clamp(52px, 7vw, 88px) 0 clamp(48px, 6vw, 76px);
+    border-bottom: 1px solid var(--border);
+    overflow: hidden;
+    --mx: 0;
+    --my: 0;
+  }
+
+  .hero::before {
+    content: "";
+    position: absolute;
+    top: -35%;
+    right: -12%;
+    width: 620px;
+    height: 620px;
+    border-radius: 50%;
+    background: radial-gradient(circle, var(--accent-soft) 0%, transparent 68%);
+    pointer-events: none;
+    translate: calc(var(--mx) * 20px) calc(var(--my) * 20px);
+    will-change: translate;
+  }
+
+  .hero-grid {
+    position: relative;
+    display: grid;
+    grid-template-columns: 1.12fr 0.88fr;
+    gap: 52px;
+    align-items: center;
+  }
+
+  .hero-grid > div:first-child {
+    translate: calc(var(--mx) * 5px) calc(var(--my) * 5px);
+    will-change: translate;
+  }
+
+  .hero .video-card {
+    translate: calc(var(--mx) * -10px) calc(var(--my) * -10px);
+    will-change: translate;
+  }
+
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background-color: var(--accent-soft);
+    color: var(--accent);
+    border: 1px solid var(--accent-border);
+    padding: 6px 13px;
+    border-radius: 999px;
+    margin-bottom: 22px;
+    font-weight: 500;
+  }
+  .badge::before {
+    content: "";
+    width: 5px; height: 5px;
+    border-radius: 50%;
+    background: currentColor;
+  }
+
+  .hero h1 {
+    font-size: clamp(1.95rem, 4vw, 2.85rem);
+    font-weight: 800;
+    line-height: 1.18;
+    margin-bottom: 20px;
+    text-wrap: balance;
+  }
+
+  .hero h1 .hl {
+    color: var(--accent);
+    position: relative;
+    white-space: nowrap;
+  }
+
+  .hero p.lead {
+    color: var(--text-muted);
+    font-size: 1.03rem;
+    margin-bottom: 30px;
+    max-width: 52ch;
+  }
+
+  .cta-group {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 24px;
+  }
+
+  .btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 11px 20px;
+    border-radius: 9px;
+    font-size: 0.94rem;
+    font-weight: 500;
+    text-decoration: none;
+    cursor: pointer;
+    border: 1px solid transparent;
+    transition: all .22s var(--ease);
+  }
+
+  .btn svg { width: 15px; height: 15px; transition: transform .22s var(--ease); }
+  .btn:hover svg { transform: translateX(3px); }
+
+  .btn-primary {
+    background-color: var(--text);
+    color: var(--bg);
+    border-color: var(--text);
+  }
+  .btn-primary:hover {
+    background-color: var(--accent);
+    border-color: var(--accent);
+    color: var(--bg);
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-md);
+  }
+
+  .btn-secondary {
+    background-color: var(--surface);
+    color: var(--text);
+    border-color: var(--border);
+  }
+  .btn-secondary:hover {
+    border-color: var(--border-strong);
+    transform: translateY(-1px);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .status-line {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    font-size: 0.83rem;
+    color: var(--text-light);
+  }
+  .status-dot {
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: #10B981;
+    box-shadow: 0 0 0 0 rgba(16, 185, 129, .45);
+    animation: livePulse 2.4s infinite;
+  }
+  @keyframes livePulse {
+    0% { box-shadow: 0 0 0 0 rgba(16, 185, 129, .45); }
+    70% { box-shadow: 0 0 0 7px rgba(16, 185, 129, 0); }
+    100% { box-shadow: 0 0 0 0 rgba(16, 185, 129, 0); }
+  }
+
+  /* ============ VIDEO CARD ============ */
+  .video-card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 12px;
+    box-shadow: var(--shadow-md);
+    transition: border-color .3s var(--ease), background-color .35s var(--ease);
+  }
+
+  .video-wrapper {
+    position: relative;
+    width: 100%;
+    aspect-ratio: 16 / 11;
+    background: radial-gradient(120% 120% at 20% 0%, #1F2A2A 0%, #141414 45%, #0B0B0C 100%);
+    border-radius: 11px;
+    overflow: hidden;
+    display: grid;
+    grid-template-rows: auto 1fr auto;
+    gap: 12px;
+    padding: 15px;
+    color: #FAFAFA;
+    isolation: isolate;
+  }
+
+  .video-wrapper::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at 50% 55%, rgba(45, 212, 191, .16), transparent 62%);
+    opacity: 0;
+    transition: opacity .6s var(--ease);
+    pointer-events: none;
+  }
+  .video-wrapper.playing::after { opacity: 1; }
+
+  .video-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    z-index: 2;
+  }
+
+  .rec-pill {
+    background: rgba(255, 255, 255, 0.1);
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    padding: 4px 10px;
+    border-radius: 999px;
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: #E4E4E7;
+  }
+
+  .rec-dot {
+    width: 6px; height: 6px;
+    border-radius: 50%;
+    background: #71717A;
+    transition: background-color .3s var(--ease);
+  }
+  .video-wrapper.playing .rec-dot {
+    background: #EF4444;
+    animation: blink 1.1s steps(2, start) infinite;
+  }
+  @keyframes blink { to { opacity: .15; } }
+
+  .timecode { color: rgba(250, 250, 250, 0.6); }
+
+  .video-center {
+    position: relative;
+    z-index: 2;
+    display: grid;
+    place-items: center;
+  }
+
+  .play-trigger {
+    position: relative;
+    width: 58px; height: 58px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.95);
+    color: #18181B;
+    border: none;
+    display: grid;
+    place-items: center;
+    cursor: pointer;
+    transition: transform .25s var(--ease), background-color .25s var(--ease);
+    box-shadow: 0 4px 20px rgba(0, 0, 0, .35);
+  }
+  .play-trigger:hover { transform: scale(1.07); }
+  .play-trigger:active { transform: scale(0.96); }
+  .play-trigger svg { width: 19px; height: 19px; }
+  .play-trigger .ic-pause { display: none; }
+  .video-wrapper.playing .play-trigger .ic-pause { display: block; }
+  .video-wrapper.playing .play-trigger .ic-play { display: none; }
+  .video-wrapper.playing .play-trigger { background: rgba(255, 255, 255, 0.16); color: #FAFAFA; }
+
+  /* pulse rings while playing */
+  .play-trigger::before,
+  .play-trigger::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    border: 1px solid rgba(45, 212, 191, 0.55);
+    opacity: 0;
+  }
+  .video-wrapper.playing .play-trigger::before { animation: ring 2.4s ease-out infinite; }
+  .video-wrapper.playing .play-trigger::after { animation: ring 2.4s ease-out .8s infinite; }
+  @keyframes ring {
+    0% { transform: scale(1); opacity: .8; }
+    100% { transform: scale(2.1); opacity: 0; }
+  }
+
+  .subtitle-preview {
+    position: relative;
+    z-index: 2;
+    background: rgba(12, 12, 14, 0.78);
+    -webkit-backdrop-filter: blur(6px);
+    backdrop-filter: blur(6px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    padding: 9px 13px;
+    border-radius: 7px;
+    font-size: 0.81rem;
+    line-height: 1.5;
+    text-align: center;
+    color: #E4E4E7;
+    min-height: 54px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: opacity .25s var(--ease);
+  }
+  .subtitle-preview.fade { opacity: 0; }
+
+  .video-progress {
+    position: absolute;
+    left: 0; right: 0; bottom: 0;
+    height: 3px;
+    background: rgba(255, 255, 255, 0.1);
+    z-index: 3;
+  }
+  .video-progress span {
+    display: block;
+    height: 100%;
+    width: 0%;
+    background: var(--accent);
+    transition: width .12s linear;
+  }
+
+  .video-caption {
+    margin-top: 11px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 12px;
+    font-size: 0.79rem;
+    color: var(--text-light);
+    padding: 0 4px;
+  }
+
+  /* ============ SECTIONS ============ */
+  section {
+    padding: clamp(56px, 7.5vw, 92px) 0;
+    border-bottom: 1px solid var(--border);
+    scroll-margin-top: 84px;
+  }
+
+  .section-header { margin-bottom: clamp(32px, 4vw, 46px); max-width: 660px; }
+
+  .section-header .eyebrow {
+    color: var(--accent);
+    display: block;
+    margin-bottom: 12px;
+    font-weight: 500;
+  }
+
+  .section-header h2 {
+    font-size: clamp(1.5rem, 2.6vw, 1.95rem);
+    font-weight: 700;
+    margin-bottom: 12px;
+    text-wrap: balance;
+  }
+
+  .section-header p {
+    color: var(--text-muted);
+    font-size: 0.98rem;
+    max-width: 60ch;
+  }
+
+  /* ============ PILLARS ============ */
+  .pillars-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 18px;
+  }
+
+  .pillar-card {
+    position: relative;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 28px 24px 30px;
+    overflow: hidden;
+    transition: border-color .3s var(--ease), transform .3s var(--ease), box-shadow .3s var(--ease), background-color .35s var(--ease);
+  }
+
+  .pillar-card::before {
+    content: "";
+    position: absolute;
+    inset: 0 0 auto 0;
+    height: 2px;
+    background: linear-gradient(90deg, var(--accent), transparent);
+    opacity: 0;
+    transition: opacity .3s var(--ease);
+  }
+
+  .pillar-card:hover {
+    transform: translateY(-3px);
+    border-color: var(--border-strong);
+    box-shadow: var(--shadow-md);
+  }
+  .pillar-card:hover::before { opacity: 1; }
+
+  .pillar-icon {
+    width: 38px; height: 38px;
+    display: grid;
+    place-items: center;
+    border-radius: 10px;
+    background: var(--accent-soft);
+    color: var(--accent);
+    margin-bottom: 16px;
+  }
+  .pillar-icon svg { width: 19px; height: 19px; }
+
+  .pillar-num {
+    color: var(--text-light);
+    display: block;
+    margin-bottom: 8px;
+    font-size: 0.7rem;
+  }
+
+  .pillar-card h3 {
+    font-size: 1.08rem;
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+
+  .pillar-card p {
+    color: var(--text-muted);
+    font-size: 0.92rem;
+  }
+
+  /* ============ CASES ============ */
+  .cases-list { display: flex; flex-direction: column; gap: 20px; }
+
+  .case-card {
+    position: relative;
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 30px;
+    transition: border-color .3s var(--ease), box-shadow .3s var(--ease), background-color .35s var(--ease);
+  }
+
+  .case-card:hover { border-color: var(--border-strong); box-shadow: var(--shadow-md); }
+
+  .case-index {
+    position: absolute;
+    top: 26px; right: 30px;
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    font-size: 2.4rem;
+    font-weight: 800;
+    letter-spacing: -0.04em;
+    color: var(--text);
+    opacity: 0.055;
+    line-height: 1;
+    pointer-events: none;
+    user-select: none;
+  }
+
+  .case-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    align-items: center;
+    margin-bottom: 14px;
+    padding-right: 60px;
+  }
+
+  .tag {
+    background: var(--bg-soft);
+    border: 1px solid var(--border);
+    color: var(--text-muted);
+    padding: 3px 10px;
+    border-radius: 6px;
+    font-size: 0.71rem;
+  }
+
+  .case-card > h3 {
+    font-size: clamp(1.08rem, 1.8vw, 1.24rem);
+    font-weight: 700;
+    margin-bottom: 24px;
+    max-width: 42ch;
+    text-wrap: balance;
+  }
+
+  .case-steps {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px 30px;
+    padding-top: 22px;
+    border-top: 1px solid var(--border);
+  }
+
+  .step-item { position: relative; padding-left: 16px; }
+
+  .step-item::before {
+    content: "";
+    position: absolute;
+    left: 0; top: 6px;
+    width: 2px; height: 14px;
+    border-radius: 2px;
+    background: var(--border-strong);
+    transition: background-color .3s var(--ease), height .3s var(--ease);
+  }
+
+  .step-item:hover::before { background: var(--accent); height: 100%; }
+
+  .step-item strong {
+    display: block;
+    font-family: 'JetBrains Mono', monospace;
+    font-size: 0.68rem;
+    font-weight: 500;
+    text-transform: uppercase;
+    letter-spacing: 0.07em;
+    color: var(--accent);
+    margin-bottom: 5px;
+  }
+
+  .step-item p {
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    line-height: 1.6;
+  }
+
+  .step-item.step-impact {
+    grid-column: 1 / -1;
+    background: var(--accent-soft);
+    border: 1px solid var(--accent-border);
+    border-radius: var(--radius-sm);
+    padding: 15px 18px 15px 18px;
+  }
+  .step-item.step-impact::before { background: var(--accent); height: 100%; }
+  .step-item.step-impact p { color: var(--text); font-size: 0.91rem; }
+
+  /* ============ STORY ============ */
+  .story-grid {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 34px;
+    align-items: start;
+  }
+
+  .col-title {
+    display: flex;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 16px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  .col-title h3 { font-size: 1rem; font-weight: 700; }
+  .col-title .mono { color: var(--text-light); font-size: 0.68rem; }
+
+  .media-stack { display: flex; flex-direction: column; gap: 12px; }
+
+  .video-item {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    padding: 18px 20px;
+    text-decoration: none;
+    color: inherit;
+    display: block;
+    transition: border-color .25s var(--ease), transform .25s var(--ease), box-shadow .25s var(--ease), background-color .35s var(--ease);
+  }
+
+  .video-item:hover {
+    border-color: var(--accent);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+  }
+
+  .video-item-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 8px;
+    color: var(--accent);
+    font-size: 0.68rem;
+  }
+  .video-item-top .dur { color: var(--text-light); }
+
+  .video-item h4 {
+    font-size: 0.98rem;
+    font-weight: 600;
+    margin-bottom: 6px;
+    line-height: 1.4;
+    transition: color .25s var(--ease);
+  }
+  .video-item:hover h4 { color: var(--accent); }
+
+  .video-item p { font-size: 0.86rem; color: var(--text-muted); line-height: 1.55; }
+
+  .essay-list {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius-sm);
+    overflow: hidden;
+    transition: background-color .35s var(--ease), border-color .35s var(--ease);
+  }
+
+  .essay-item {
+    display: block;
+    padding: 17px 20px;
+    text-decoration: none;
+    border-bottom: 1px solid var(--border);
+    transition: background-color .2s var(--ease);
+  }
+  .essay-item:last-child { border-bottom: none; }
+  .essay-item:hover { background: var(--bg-soft); }
+
+  .essay-item h4 {
+    font-size: 0.95rem;
+    font-weight: 600;
+    line-height: 1.4;
+    margin-bottom: 4px;
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    gap: 14px;
+    transition: color .2s var(--ease);
+  }
+  .essay-item:hover h4 { color: var(--accent); }
+
+  .essay-item .arrow {
+    color: var(--text-light);
+    font-size: 0.85rem;
+    flex-shrink: 0;
+    transition: transform .2s var(--ease), color .2s var(--ease);
+  }
+  .essay-item:hover .arrow { transform: translate(2px, -2px); color: var(--accent); }
+
+  .essay-item p { font-size: 0.84rem; color: var(--text-muted); line-height: 1.55; }
+
+  /* ============ FOOTER ============ */
+  footer {
+    padding: clamp(56px, 7vw, 88px) 0 44px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  footer::before {
+    content: "";
+    position: absolute;
+    bottom: -55%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 900px;
+    height: 620px;
+    border-radius: 50%;
+    background: radial-gradient(circle, var(--accent-soft) 0%, transparent 65%);
+    pointer-events: none;
+  }
+
+  .footer-box {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+    max-width: 680px;
+  }
+
+  .footer-box .eyebrow { color: var(--accent); font-weight: 500; }
+
+  .footer-box h2 {
+    font-size: clamp(1.3rem, 2.6vw, 1.7rem);
+    font-weight: 700;
+    line-height: 1.35;
+    text-wrap: balance;
+  }
+
+  .social-links { display: flex; flex-wrap: wrap; gap: 10px; }
+
+  .social-links a {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    color: var(--text);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 500;
+    padding: 9px 15px;
+    border: 1px solid var(--border);
+    border-radius: 9px;
+    background: var(--surface);
+    transition: all .22s var(--ease);
+  }
+
+  .social-links a:hover {
+    color: var(--accent);
+    border-color: var(--accent);
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-sm);
+  }
+
+  .social-links a svg { width: 14px; height: 14px; opacity: .65; }
+  .social-links a:hover svg { opacity: 1; }
+
+  .copyright {
+    margin-top: 20px;
+    padding-top: 22px;
+    border-top: 1px solid var(--border);
+    font-size: 0.8rem;
+    color: var(--text-light);
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 10px;
+    width: 100%;
+  }
+
+  .copyright .mono { font-size: 0.66rem; }
+
+  /* ============ REVEAL ============ */
+  .js .reveal {
+    opacity: 0;
+    transform: translateY(16px);
+    transition: opacity .7s var(--ease), transform .7s var(--ease);
+    transition-delay: calc(var(--d, 0) * 80ms);
+  }
+  .js .reveal.in { opacity: 1; transform: none; }
+
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+      animation-duration: .001ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: .001ms !important;
+    }
+    .js .reveal { opacity: 1; transform: none; }
+    .hero::before,
+    .hero .video-card,
+    .hero-grid > div:first-child {
+      translate: none !important;
+    }
+  }
+
+  /* ============ RESPONSIVE ============ */
+  @media (max-width: 900px) {
+    .hero-grid,
+    .pillars-grid,
+    .story-grid {
+      grid-template-columns: 1fr;
+    }
+    .hero-grid { gap: 40px; }
+    .video-card { max-width: 460px; }
+  }
+
+  @media (max-width: 860px) {
+    .menu-btn { display: inline-flex; }
+
+    .nav-links {
+      position: absolute;
+      top: 100%;
+      left: 0; right: 0;
+      display: none;
+      flex-direction: column;
+      gap: 2px;
+      padding: 10px 24px 20px;
+      background: var(--bg);
+      border-bottom: 1px solid var(--border);
+      box-shadow: var(--shadow-md);
+    }
+    .nav-links.open { display: flex; }
+    .nav-links a { padding: 12px 12px; font-size: 0.98rem; }
+    .nav-links a.active::after { display: none; }
+    .nav-links a.active { background: var(--accent-soft); }
+  }
+
+  @media (max-width: 720px) {
+    .case-steps { grid-template-columns: 1fr; }
+    .case-card { padding: 24px 20px; }
+    .case-index { top: 20px; right: 20px; font-size: 2rem; }
+    .case-meta { padding-right: 48px; }
+    .video-caption { font-size: 0.74rem; }
+    .hero::before { display: none; }
+  }
+
+  @media (max-width: 420px) {
+    .container { padding: 0 18px; }
+    .cta-group { flex-direction: column; align-items: stretch; }
+    .btn { justify-content: center; }
+  }
+</style>
+</head>
+
+<body id="top">
+
+<!-- ================= HEADER ================= -->
+<header>
+  <div class="container nav-inner">
+    <a href="#top" class="brand">
+      <span class="brand-dot"></span>
+      Yoga.
     </a>
 
-    <!--=================== SwiperJS  ====================-->
-    <script src="https://cdn.jsdelivr.net/npm/swiper@8/swiper-bundle.min.js"></script>
+    <nav class="nav-links" id="navLinks">
+      <a href="#cara-kerja">Cara Kerja</a>
+      <a href="#bedah-kasus">Bedah Kasus</a>
+      <a href="#ruang-cerita">Ruang Cerita</a>
+      <a href="#kontak">Ngobrol</a>
+    </nav>
 
-    <!--=================== ScrollReveal ==================-->
-    <script src="https://unpkg.com/scrollreveal"></script>
+    <div class="nav-actions">
+      <button class="icon-btn" id="themeToggle" aria-label="Ganti tema terang / gelap">
+        <svg class="ic-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path>
+        </svg>
+        <svg class="ic-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path>
+        </svg>
+      </button>
 
-    <!--=================== Main JS ====================-->
-    <script src="assets/js/main.js"></script>
-  </body>
+      <button class="icon-btn menu-btn" id="menuBtn" aria-label="Buka menu" aria-expanded="false" aria-controls="navLinks">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round">
+          <path d="M4 7h16M4 12h16M4 17h16"></path>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <div class="scroll-progress" aria-hidden="true"><span id="progressBar"></span></div>
+</header>
+
+<main>
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div>
+        <span class="badge mono">Systems Thinker &amp; Technical Storyteller</span>
+
+        <h1 class="reveal" style="--d:0">
+          Anak IT yang ngodingnya biasa aja, tapi paling bisa diandalkan buat <span class="hl">nerjemahin sistem ribet</span> jadi bahasa manusia.
+        </h1>
+
+        <p class="lead reveal" style="--d:1">
+          Sehari-hari menjembatani kebutuhan user, aturan operasional, dan tim teknis — sekalian bikin konten yang ngebahas irisan teknologi, visual, dan psikologi manusia.
+        </p>
+
+        <div class="cta-group reveal" style="--d:2">
+          <a href="#bedah-kasus" class="btn btn-primary">
+            Lihat Bedah Kasus
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+          </a>
+          <a href="#ruang-cerita" class="btn btn-secondary">
+            Tonton &amp; Baca Cerita
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"></path></svg>
+          </a>
+        </div>
+
+        <p class="status-line reveal" style="--d:3">
+          <span class="status-dot"></span>
+          Terbuka untuk diskusi alur sistem, UX, &amp; kolaborasi konten
+        </p>
+      </div>
+
+      <!-- SLOT VIDEO WELCOMING (15–30 DETIK) -->
+      <div class="video-card reveal" style="--d:2">
+        <div class="video-wrapper" id="videoBox">
+          <!-- Ganti dengan elemen <video> asli bila file sudah siap:
+               <video src="welcoming-yoga.mp4" poster="thumbnail.jpg" playsinline controls></video>
+               lalu hapus .video-center & .subtitle-preview di bawah. -->
+
+          <div class="video-top">
+            <span class="rec-pill mono"><span class="rec-dot"></span> INTRO · TALKING HEAD</span>
+            <span class="mono timecode" id="timecode">00:00 / 00:25</span>
+          </div>
+
+          <div class="video-center">
+            <button class="play-trigger" id="playBtn" aria-label="Putar video perkenalan">
+              <svg class="ic-play" viewBox="0 0 24 24" fill="currentColor"><polygon points="7 4 20 12 7 20 7 4"></polygon></svg>
+              <svg class="ic-pause" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16" rx="1"></rect><rect x="14" y="4" width="4" height="16" rx="1"></rect></svg>
+            </button>
+          </div>
+
+          <div class="subtitle-preview" id="subtitleText" aria-live="polite">
+            &ldquo;Halo, saya Yoga. Kerja saya memastikan sistem yang rumit tetap masuk akal buat manusia...&rdquo;
+          </div>
+
+          <div class="video-progress" aria-hidden="true"><span id="videoFill"></span></div>
+        </div>
+
+        <div class="video-caption">
+          <span>Perkenalan singkat · 25 detik</span>
+          <span class="mono">ID / SUB</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= PILLARS ================= -->
+  <section id="cara-kerja">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="mono eyebrow">01 / Cara Kerja</span>
+        <h2>Bukan pamer bahasa pemrograman, ini peran yang saya pegang</h2>
+        <p>Di era AI yang bikin eksekusi kode makin cepat, nilai utama saya ada di titik temu antara alur sistem, aturan lapangan, dan cara manusia berpikir.</p>
+      </div>
+
+      <div class="pillars-grid">
+        <article class="pillar-card reveal" style="--d:0">
+          <div class="pillar-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 7h7M4 12h13M4 17h7"></path><circle cx="18" cy="7" r="2.2"></circle><circle cx="18" cy="17" r="2.2"></circle>
+            </svg>
+          </div>
+          <span class="pillar-num mono">Pilar 01</span>
+          <h3>User-to-Tech Translator</h3>
+          <p>Mendengarkan keluhan pengguna di lapangan yang sering masih abstrak, melacak akar masalahnya, lalu menerjemahkannya menjadi permintaan teknis yang jelas untuk tim developer.</p>
+        </article>
+
+        <article class="pillar-card reveal" style="--d:1">
+          <div class="pillar-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 3l7 3v6c0 4.4-3 7.6-7 9-4-1.4-7-4.6-7-9V6l7-3z"></path><path d="M9.2 12l2 2 3.6-4"></path>
+            </svg>
+          </div>
+          <span class="pillar-num mono">Pilar 02</span>
+          <h3>Operational &amp; Process Guardrail</h3>
+          <p>Memastikan sistem yang berjalan di lapangan — mulai dari alur pencatatan hingga kepatuhan prosedur — tetap ramah dipakai operator dan minim <em>human error</em>.</p>
+        </article>
+
+        <article class="pillar-card reveal" style="--d:2">
+          <div class="pillar-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2.5 12s3.5-6.5 9.5-6.5S21.5 12 21.5 12s-3.5 6.5-9.5 6.5S2.5 12 2.5 12z"></path><circle cx="12" cy="12" r="2.8"></circle>
+            </svg>
+          </div>
+          <span class="pillar-num mono">Pilar 03</span>
+          <h3>Visual &amp; Cognitive UX Thinker</h3>
+          <p>Menganalisis bagaimana manusia berinteraksi dengan layar dan alur kerja dari sisi psikologi — mengurangi beban mikir pengguna lewat tata letak dan alur yang masuk akal.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= CASES ================= -->
+  <section id="bedah-kasus">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="mono eyebrow">02 / Bedah Kasus &amp; Analisis UX</span>
+        <h2>Bagaimana masalah di lapangan diterjemahkan jadi solusi</h2>
+        <p>Tiga catatan pendek tentang merapikan alur kerja, menjembatani komunikasi lintas divisi, dan membedah pengalaman pengguna dari sisi psikologi.</p>
+      </div>
+
+      <div class="cases-list">
+
+        <!-- Case 1 -->
+        <article class="case-card reveal" style="--d:0">
+          <span class="case-index" aria-hidden="true">01</span>
+
+          <div class="case-meta">
+            <span class="tag mono">Operational Flow</span>
+            <span class="tag mono">Compliance &amp; Adoption</span>
+          </div>
+
+          <h3>Merapikan alur serialisasi &amp; edukasi operator di lini produksi</h3>
+
+          <div class="case-steps">
+            <div class="step-item">
+              <strong>Masalah Awal</strong>
+              <p>Proses pencatatan dan pelabelan kemasan pada lini produksi punya risiko tinggi salah input saat ritme kerja operator sedang cepat.</p>
+            </div>
+            <div class="step-item">
+              <strong>Celah Alur &amp; Psikologi</strong>
+              <p>Operator bukan kurang teliti, tapi terbebani urutan langkah di layar yang kurang intuitif di bawah tekanan target produksi dan regulasi ketat.</p>
+            </div>
+            <div class="step-item">
+              <strong>Solusi</strong>
+              <p>Menyesuaikan tata letak tombol agar sesuai urutan gerak operator, merapikan SOP lapangan, dan mendampingi pelatihan langsung dengan bahasa sederhana.</p>
+            </div>
+            <div class="step-item step-impact">
+              <strong>Dampak</strong>
+              <p>Alur kerja lini kemasan berjalan lebih lancar, kesalahan input berkurang, dan sistem tetap memenuhi standar validasi serta jejak audit.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Case 2 -->
+        <article class="case-card reveal" style="--d:1">
+          <span class="case-index" aria-hidden="true">02</span>
+
+          <div class="case-meta">
+            <span class="tag mono">Cross-Team Bridge</span>
+            <span class="tag mono">Root-Cause Analysis</span>
+          </div>
+
+          <h3>Menelusuri tiket minor yang ternyata menyangkut alur lintas divisi</h3>
+
+          <div class="case-steps">
+            <div class="step-item">
+              <strong>Masalah Awal</strong>
+              <p>Muncul keluhan harian user yang awalnya terlihat seperti gangguan kecil pada tampilan data di salah satu sistem internal.</p>
+            </div>
+            <div class="step-item">
+              <strong>Celah Alur &amp; Psikologi</strong>
+              <p>Setelah ditelusuri, akarnya bukan sekadar bug teknis, melainkan perbedaan cara pandang alur input antara tim hulu dan tim pembaca data di hilir.</p>
+            </div>
+            <div class="step-item">
+              <strong>Solusi</strong>
+              <p>Memetakan ulang alur datanya, menyamakan definisi kebutuhan kedua belah pihak, lalu merumuskan spesifikasi perbaikan yang presisi untuk developer.</p>
+            </div>
+            <div class="step-item step-impact">
+              <strong>Dampak</strong>
+              <p>Masalah selesai tanpa perlu bongkar ulang sistem besar-besaran, dan komunikasi antar-divisi terkait data tersebut menjadi satu bahasa.</p>
+            </div>
+          </div>
+        </article>
+
+        <!-- Case 3 -->
+        <article class="case-card reveal" style="--d:2">
+          <span class="case-index" aria-hidden="true">03</span>
+
+          <div class="case-meta">
+            <span class="tag mono">UX &amp; Psychology</span>
+            <span class="tag mono">Analisis Mandiri</span>
+          </div>
+
+          <h3>Kenapa satu tombol yang salah posisi bisa membuat pengguna ragu?</h3>
+
+          <div class="case-steps">
+            <div class="step-item">
+              <strong>Masalah Awal</strong>
+              <p>Banyak antarmuka website dan aplikasi yang secara fungsi berjalan normal, namun sering memicu salah klik atau membuat pengguna berhenti lama.</p>
+            </div>
+            <div class="step-item">
+              <strong>Celah Alur &amp; Psikologi</strong>
+              <p>Terlalu banyak aksi sejajar memicu <em>decision fatigue</em>, sementara hierarki visual yang kabur membuat mata gagal menangkap pilihan utama dalam 3 detik.</p>
+            </div>
+            <div class="step-item">
+              <strong>Solusi</strong>
+              <p>Membedah ulang tata letak menggunakan prinsip beban kognitif (<em>cognitive load</em>), kontras visual, dan mikro-teks yang memberi kepastian hasil aksi.</p>
+            </div>
+            <div class="step-item step-impact">
+              <strong>Dampak</strong>
+              <p>Menjadi kerangka evaluasi praktis untuk menilai apakah sebuah tampilan benar-benar membantu manusia atau justru menambah beban mikir.</p>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= STORY ================= -->
+  <section id="ruang-cerita">
+    <div class="container">
+      <div class="section-header reveal">
+        <span class="mono eyebrow">03 / Ruang Cerita</span>
+        <h2>Membahas teknologi, visual, dan psikologi dengan bahasa awam</h2>
+        <p>Arsip video <em>talking head</em> dan tulisan esai sebagai ruang latihan menerjemahkan fenomena di sekitar kita agar lebih mudah dicerna.</p>
+      </div>
+
+      <div class="story-grid">
+
+        <!-- Kolom Video -->
+        <div class="reveal" style="--d:0">
+          <div class="col-title">
+            <h3>Video Talking Head</h3>
+            <span class="mono">Visual &amp; Psikologi</span>
+          </div>
+
+          <div class="media-stack">
+            <a href="#" class="video-item">
+              <div class="video-item-top mono">
+                <span>▶ Tonton Konsep</span>
+                <span class="dur">01:15</span>
+              </div>
+              <h4>Kenapa isu penting negara sering tenggelam oleh drama konflik horizontal?</h4>
+              <p>Membedah bagaimana algoritma media sosial memanfaatkan celah psikologi emosi manusia untuk mengalihkan perhatian publik.</p>
+            </a>
+
+            <a href="#" class="video-item">
+              <div class="video-item-top mono">
+                <span>▶ Tonton Konsep</span>
+                <span class="dur">01:00</span>
+              </div>
+              <h4>Aplikasi gratis yang sebenarnya membayar dengan perilaku kita</h4>
+              <p>Menjelaskan prinsip <em>Zero-Price Effect</em> dan bagaimana kebiasaan pengguna sehari-hari menjadi komoditas data.</p>
+            </a>
+
+            <a href="#" class="video-item">
+              <div class="video-item-top mono">
+                <span>▶ Tonton Konsep</span>
+                <span class="dur">00:55</span>
+              </div>
+              <h4>Kenapa tampilan yang "simpel" justru paling susah dibuat?</h4>
+              <p>Catatan singkat soal beban kognitif pada desain antarmuka dan kenapa mengurangi elemen jauh lebih sulit daripada menambah fitur.</p>
+            </a>
+          </div>
+        </div>
+
+        <!-- Kolom Esai -->
+        <div class="reveal" style="--d:1">
+          <div class="col-title">
+            <h3>Esai Pilihan (Medium)</h3>
+            <span class="mono">Tulisan</span>
+          </div>
+
+          <div class="essay-list">
+            <a href="#" class="essay-item">
+              <h4><span>Menjadi penerjemah di antara mesin dan manusia</span><span class="arrow">↗</span></h4>
+              <p>Refleksi tentang kenapa kemampuan mendengar jauh lebih krusial daripada sekadar hafal istilah teknis.</p>
+            </a>
+
+            <a href="#" class="essay-item">
+              <h4><span>Belajar dari layar yang membuat kita lelah</span><span class="arrow">↗</span></h4>
+              <p>Catatan kecil tentang empati digital, tata letak visual, dan cara teknologi memperlakukan perhatian kita.</p>
+            </a>
+
+            <a href="#" class="essay-item">
+              <h4><span>Merapikan yang sudah ada vs membangun dari nol</span><span class="arrow">↗</span></h4>
+              <p>Perspektif lain tentang nilai kerja di balik layar dalam menjaga sistem tetap hidup di dunia nyata.</p>
+            </a>
+
+            <a href="#" class="essay-item">
+              <h4><span>Pertama kali mendengar: soal rasa, cerita, dan ekspektasi</span><span class="arrow">↗</span></h4>
+              <p>Esai personal tentang bagaimana sebuah karya membangun koneksi emosional sejak detik pertama.</p>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer id="kontak">
+  <div class="container">
+    <div class="footer-box">
+      <span class="mono eyebrow">04 / Kontak &amp; Diskusi</span>
+
+      <h2>Lagi butuh partner diskusi soal alur sistem, pengalaman pengguna, atau mau ngajak kolaborasi konten? Ngobrol aja dulu.</h2>
+
+      <div class="social-links">
+        <a href="#" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5zM3 9h4v12H3zM10 9h3.8v1.7h.05c.53-.95 1.83-1.95 3.76-1.95C21.5 8.75 22 11 22 14.1V21h-4v-6.1c0-1.46-.03-3.34-2.05-3.34-2.05 0-2.36 1.58-2.36 3.23V21h-3.6z"/></svg>
+          LinkedIn
+        </a>
+        <a href="#" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 4h16v16H4z" opacity=".18"/><path d="M6.5 8.5h1.8v7H6.5zM7.4 5.4a1.05 1.05 0 1 1 0 2.1 1.05 1.05 0 0 1 0-2.1zM10 8.5h1.7v1c.3-.55 1.05-1.15 2.15-1.15 2.3 0 2.75 1.4 2.75 3.3v3.85h-1.8v-3.4c0-.85-.02-1.9-1.15-1.9-1.15 0-1.35.9-1.35 1.85v3.45H10z"/></svg>
+          Medium
+        </a>
+        <a href="https://www.tiktok.com/@satumingguberlalu" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 5.8a4.8 4.8 0 0 1-1.1-3.1h-3v12.1a2.7 2.7 0 1 1-2.3-2.7V9a5.7 5.7 0 1 0 5.3 5.7V9.3a7.8 7.8 0 0 0 4.1 1.2V7.6a4.8 4.8 0 0 1-3-1.8z"/></svg>
+          TikTok
+        </a>
+        <a href="mailto:halo@domainkamu.com">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"></rect><path d="m3.5 6.5 8.5 6 8.5-6"></path></svg>
+          Email
+        </a>
+      </div>
+
+      <div class="copyright">
+        <span>© 2026 Yoga — Dirancang dengan pendekatan editorial dan ketenangan visual.</span>
+        <span class="mono">Built with care</span>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function () {
+  'use strict';
+
+  const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---------- 1. THEME TOGGLE ---------- */
+  const themeBtn = document.getElementById('themeToggle');
+  const root = document.documentElement;
+
+  themeBtn.addEventListener('click', () => {
+    const next = root.dataset.theme === 'dark' ? 'light' : 'dark';
+    root.dataset.theme = next;
+    try { localStorage.setItem('theme', next); } catch (e) {}
+    const metaTheme = document.querySelector('meta[name="theme-color"]');
+    if (metaTheme) metaTheme.setAttribute('content', next === 'dark' ? '#0C0A09' : '#FAFAF9');
+  });
+
+  /* ---------- 2. MOBILE MENU ---------- */
+  const menuBtn = document.getElementById('menuBtn');
+  const navLinks = document.getElementById('navLinks');
+
+  menuBtn.addEventListener('click', () => {
+    const open = navLinks.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded', String(open));
+    menuBtn.setAttribute('aria-label', open ? 'Tutup menu' : 'Buka menu');
+  });
+
+  navLinks.addEventListener('click', (e) => {
+    if (e.target.tagName === 'A') {
+      navLinks.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded', 'false');
+    }
+  });
+
+  /* ---------- 3. SCROLL PROGRESS ---------- */
+  const progressBar = document.getElementById('progressBar');
+  let ticking = false;
+
+  function updateProgress() {
+    const h = document.documentElement;
+    const max = h.scrollHeight - h.clientHeight;
+    const pct = max > 0 ? (h.scrollTop / max) * 100 : 0;
+    progressBar.style.width = pct + '%';
+    ticking = false;
+  }
+
+  window.addEventListener('scroll', () => {
+    if (!ticking) {
+      ticking = true;
+      requestAnimationFrame(updateProgress);
+    }
+  }, { passive: true });
+
+  updateProgress();
+
+  /* ---------- 4. REVEAL ON SCROLL ---------- */
+  const revealEls = document.querySelectorAll('.reveal');
+
+  if ('IntersectionObserver' in window && !reduceMotion) {
+    const revealObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('in');
+          revealObserver.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.12, rootMargin: '0px 0px -60px 0px' });
+
+    revealEls.forEach((el) => revealObserver.observe(el));
+  } else {
+    revealEls.forEach((el) => el.classList.add('in'));
+  }
+
+  /* ---------- 5. ACTIVE NAV LINK ---------- */
+  const sections = Array.from(document.querySelectorAll('main section[id], footer[id]'));
+  const navAnchors = Array.from(navLinks.querySelectorAll('a'));
+
+  if ('IntersectionObserver' in window && sections.length) {
+    const navObserver = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        const id = '#' + entry.target.id;
+        navAnchors.forEach((a) => {
+          a.classList.toggle('active', a.getAttribute('href') === id);
+        });
+      });
+    }, { rootMargin: '-45% 0px -50% 0px' });
+
+    sections.forEach((s) => navObserver.observe(s));
+  }
+
+  /* ---------- 6. VIDEO SIMULATION ---------- */
+  const videoBox   = document.getElementById('videoBox');
+  const playBtn    = document.getElementById('playBtn');
+  const subtitleEl = document.getElementById('subtitleText');
+  const timecodeEl = document.getElementById('timecode');
+  const videoFill  = document.getElementById('videoFill');
+
+  const DURATION = 25;
+
+  const CUES = [
+    { at: 0,  text: '“Halo, saya Yoga. Kerja saya memastikan sistem yang rumit tetap masuk akal buat manusia...”' },
+    { at: 9,  text: '“Saya bukan tipe yang jago ngoding dari nol, tapi saya jago nerjemahin masalah lapangan jadi spesifikasi teknis...”' },
+    { at: 17, text: '“Kalau kamu butuh jembatan antara user, proses, dan tim developer — kita perlu ngobrol.”' }
+  ];
+
+  let playing = false;
+  let elapsed = 0;
+  let lastTs = 0;
+  let rafId = null;
+  let currentCue = -1;
+
+  function pad(n) { return String(Math.floor(n)).padStart(2, '0'); }
+
+  function render() {
+    videoFill.style.width = (elapsed / DURATION) * 100 + '%';
+    const secs = Math.floor(elapsed);
+    const centis = Math.floor((elapsed - secs) * 100);
+    timecodeEl.textContent = pad(secs) + ':' + pad(centis) + ' / 00:' + pad(DURATION);
+
+    let cueIndex = 0;
+    for (let i = 0; i < CUES.length; i++) {
+      if (elapsed >= CUES[i].at) cueIndex = i;
+    }
+    if (cueIndex !== currentCue) {
+      currentCue = cueIndex;
+      subtitleEl.classList.add('fade');
+      window.setTimeout(() => {
+        subtitleEl.textContent = CUES[cueIndex].text;
+        subtitleEl.classList.remove('fade');
+      }, reduceMotion ? 0 : 180);
+    }
+  }
+
+  function loop(ts) {
+    if (!playing) return;
+    if (!lastTs) lastTs = ts;
+    elapsed += (ts - lastTs) / 1000;
+    lastTs = ts;
+
+    if (elapsed >= DURATION) {
+      elapsed = DURATION;
+      render();
+      stop(true);
+      return;
+    }
+
+    render();
+    rafId = requestAnimationFrame(loop);
+  }
+
+  function start() {
+    if (elapsed >= DURATION) {
+      elapsed = 0;
+      currentCue = -1;
+    }
+    playing = true;
+    lastTs = 0;
+    videoBox.classList.add('playing');
+    playBtn.setAttribute('aria-label', 'Jeda video perkenalan');
+    render();
+    rafId = requestAnimationFrame(loop);
+  }
+
+  function stop(finished) {
+    playing = false;
+    if (rafId) cancelAnimationFrame(rafId);
+    rafId = null;
+    lastTs = 0;
+    videoBox.classList.remove('playing');
+    playBtn.setAttribute('aria-label', 'Putar video perkenalan');
+
+    if (finished) {
+      window.setTimeout(() => {
+        elapsed = 0;
+        currentCue = -1;
+        render();
+      }, 900);
+    }
+  }
+
+  playBtn.addEventListener('click', () => {
+    playing ? stop(false) : start();
+  });
+
+  render();
+
+  /* ---------- 7. HERO PARALLAX (mouse, subtle) ---------- */
+  const hero = document.querySelector('.hero');
+  const canHover = window.matchMedia('(pointer:fine)').matches;
+
+  if (hero && !reduceMotion && canHover) {
+    let tx = 0, ty = 0;
+    let cx = 0, cy = 0;
+    let raf = null;
+
+    const tick = () => {
+      cx += (tx - cx) * 0.08;
+      cy += (ty - cy) * 0.08;
+
+      hero.style.setProperty('--mx', cx.toFixed(4));
+      hero.style.setProperty('--my', cy.toFixed(4));
+
+      if (Math.abs(tx - cx) > 0.0005 || Math.abs(ty - cy) > 0.0005) {
+        raf = requestAnimationFrame(tick);
+      } else {
+        raf = null;
+      }
+    };
+
+    const kick = () => {
+      if (!raf) raf = requestAnimationFrame(tick);
+    };
+
+    hero.addEventListener('pointermove', (e) => {
+      const r = hero.getBoundingClientRect();
+      tx = ((e.clientX - r.left) / r.width - 0.5) * 2;
+      ty = ((e.clientY - r.top) / r.height - 0.5) * 2;
+      kick();
+    }, { passive: true });
+
+    hero.addEventListener('pointerleave', () => {
+      tx = 0;
+      ty = 0;
+      kick();
+    });
+  }
+})();
+</script>
+
+</body>
 </html>
