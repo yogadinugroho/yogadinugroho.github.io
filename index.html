@@ -559,6 +559,46 @@
     padding: 0 4px;
   }
 
+  .video-link {
+    text-decoration: none;
+    cursor: pointer;
+  }
+
+  .video-thumb {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0.42;
+    transition: transform .45s var(--ease), opacity .35s var(--ease);
+    z-index: 1;
+  }
+
+  .video-link:hover .video-thumb {
+    transform: scale(1.03);
+    opacity: 0.55;
+  }
+
+  .video-link:hover .play-trigger {
+    transform: scale(1.08);
+    background: var(--accent);
+    color: #FFFFFF;
+  }
+
+  .video-link .rec-dot {
+    background: #10B981;
+  }
+
+  .caption-link {
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  .caption-link:hover {
+    text-decoration: underline;
+  }
+
   /* ============ SECTIONS ============ */
   section {
     padding: clamp(56px, 7.5vw, 92px) 0;
@@ -1081,34 +1121,38 @@
       </div>
 
       <!-- SLOT VIDEO WELCOMING (15–30 DETIK) -->
+      <!-- SAMPLE VIDEO TALKING HEAD (LINK KE INSTAGRAM) -->
       <div class="video-card reveal" style="--d:2">
-        <div class="video-wrapper" id="videoBox">
-          <!-- Ganti dengan elemen <video> asli bila file sudah siap:
-               <video src="welcoming-yoga.mp4" poster="thumbnail.jpg" playsinline controls></video>
-               lalu hapus .video-center & .subtitle-preview di bawah. -->
+        <a href="https://www.instagram.com/reel/GANTI_DENGAN_KODE_REEL_KAMU/" 
+          target="_blank" 
+          rel="noopener" 
+          class="video-wrapper video-link" 
+          aria-label="Tonton sample video talking head di Instagram">
+
+          <!-- OPSIONAL: Hapus komentar <img> di bawah kalau sudah punya screenshot/thumbnail video -->
+          <!-- <img src="thumb-talking-head.jpg" alt="Preview video talking head Yoga" class="video-thumb" /> -->
 
           <div class="video-top">
-            <span class="rec-pill mono"><span class="rec-dot"></span> INTRO · TALKING HEAD</span>
-            <span class="mono timecode" id="timecode">00:00 / 00:25</span>
+            <span class="rec-pill mono"><span class="rec-dot"></span> SAMPLE · TALKING HEAD</span>
+            <span class="mono timecode">INSTAGRAM ↗</span>
           </div>
 
           <div class="video-center">
-            <button class="play-trigger" id="playBtn" aria-label="Putar video perkenalan">
-              <svg class="ic-play" viewBox="0 0 24 24" fill="currentColor"><polygon points="7 4 20 12 7 20 7 4"></polygon></svg>
-              <svg class="ic-pause" viewBox="0 0 24 24" fill="currentColor"><rect x="6" y="4" width="4" height="16" rx="1"></rect><rect x="14" y="4" width="4" height="16" rx="1"></rect></svg>
-            </button>
+            <span class="play-trigger" aria-hidden="true">
+              <svg class="ic-play" viewBox="0 0 24 24" fill="currentColor">
+                <polygon points="7 4 20 12 7 20 7 4"></polygon>
+              </svg>
+            </span>
           </div>
 
-          <div class="subtitle-preview" id="subtitleText" aria-live="polite">
-            &ldquo;Halo, saya Yoga. Kerja saya memastikan sistem yang rumit tetap masuk akal buat manusia...&rdquo;
+          <div class="subtitle-preview">
+            &ldquo;Tulis satu kalimat hook pembuka dari video IG kamu di sini biar pengunjung langsung kebayang gaya ngomongmu...&rdquo;
           </div>
-
-          <div class="video-progress" aria-hidden="true"><span id="videoFill"></span></div>
-        </div>
+        </a>
 
         <div class="video-caption">
-          <span>Perkenalan singkat · 25 detik</span>
-          <span class="mono">ID / SUB</span>
+          <span>Contoh cara saya menjelaskan konsep</span>
+          <a href="https://www.instagram.com/reel/GANTI_DENGAN_KODE_REEL_KAMU/" target="_blank" rel="noopener" class="mono caption-link">Buka di IG ↗</a>
         </div>
       </div>
     </div>
